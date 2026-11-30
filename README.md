@@ -8,15 +8,8 @@
 
 **官网（功能总览 · 实机截图 · 更新日志）**：<https://imjxxl.github.io/mandu-site/>
 
-## 📥 下载
 
-| 渠道 | 链接 | 说明 |
-|---|---|---|
-| 官网 | <https://imjxxl.github.io/mandu-site/> | 功能总览与实机截图 |
-| **Gitee Releases**（国内推荐） | <https://gitee.com/imjxxl/mandu/releases/latest> | 国内下载快 |
-| GitHub Releases | <https://github.com/IMJXXL/Mandu/releases/latest> | 最新正式版 |
-
-> 1.5 免费系列**永久免费、无任何限制**，画质增强等功能一应俱全，从上述渠道均可下载。
+> 1.5 免费系列**永久免费、无任何限制**，画质增强等功能一应俱全，。
 
 ## ✨ 功能亮点
 
